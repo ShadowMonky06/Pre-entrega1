@@ -15,12 +15,19 @@
   <body>
     <header>
       <nav>
+        <img class="logo-svg" src="../assets/cerebro-de-chip.svg" />
         <ul>
-          <li><a href="../index.html">Inicio</a></li>
-          <li><a href="#">Sobre mí</a></li>
-          <li><a href="./proyectos.html">Proyectos</a></li>
-          <li><a href="./faq.html">FAQ</a></li>
-          <li><a href="./contacto.html">Contacto</a></li>
+          <li class="item-menu"><a href="../index.html">Inicio</a></li>
+          <li class="item-menu">
+            <a href="#">Sobre mí</a>
+          </li>
+          <li class="item-menu">
+            <a href="./proyectos.html">Proyectos</a>
+          </li>
+          <li class="item-menu"><a href="./faq.html">FAQ</a></li>
+          <li class="item-menu">
+            <a href="./contacto.html">Contacto</a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -28,41 +35,42 @@
       <h1>Sobre mí</h1>
       <section>
         <h2>Mi historia</h2>
+        <div class="article-card">
+          <article class="main-card">
+            <h3>Donde nacì</h3>
+            <figure>
+              <img
+                src="../assets/hospital-santa-rosa-pueblo-libre.jpg"
+                alt="Foto del Hospital Santa Rosa de Pueblo Libre"
+              />
+              <figcaption>
+                Hospital Santa Rosa de Pueblo Libre, donde nací
+              </figcaption>
+            </figure>
+            <p>
+              Yo actualmente vivo en Magdalena del Mar pero legalmente naci en
+              Pueblo Libre, mi madre fue hospitalizada ahí por complicaciones y
+              naci yo siendo 8 mesino
+            </p>
+          </article>
 
-        <article>
-          <h3>Donde nacì</h3>
-          <figure>
-            <img
-              src="../assets/hospital-santa-rosa-pueblo-libre.jpg"
-              alt="Foto del Hospital Santa Rosa de Pueblo Libre"
-            />
-            <figcaption>
-              Hospital Santa Rosa de Pueblo Libre, donde nací
-            </figcaption>
-          </figure>
-          <p>
-            Yo actualmente vivo en Magdalena del Mar pero legalmente naci en
-            Pueblo Libre, mi madre fue hospitalizada ahí por complicaciones y
-            naci yo siendo 8 mesino
-          </p>
-        </article>
-
-        <article>
-          <h3>Donde estudie</h3>
-          <figure>
-            <img
-              src="../assets/sedes-franquicias-pamer-colegios_magdalena-secundaria-16.jpg"
-              alt="Foto del Colegio Pamer de Magdalena del Mar"
-            />
-            <figcaption>
-              Colegio Pamer de Magdalena, donde estudié secundaria
-            </figcaption>
-          </figure>
-          <p>
-            Mi secundaria la pase en Pamer magdalena aunque haya habido pandemia
-            y no me gradue presencialmente fue un buen colegio
-          </p>
-        </article>
+          <article class="main-card">
+            <h3>Donde estudie</h3>
+            <figure>
+              <img
+                src="../assets/sedes-franquicias-pamer-colegios_magdalena-secundaria-16.jpg"
+                alt="Foto del Colegio Pamer de Magdalena del Mar"
+              />
+              <figcaption>
+                Colegio Pamer de Magdalena, donde estudié secundaria
+              </figcaption>
+            </figure>
+            <p>
+              Mi secundaria la pase en Pamer magdalena aunque haya habido
+              pandemia y no me gradue presencialmente fue un buen colegio
+            </p>
+          </article>
+        </div>
       </section>
     </main>
     <footer>
@@ -75,16 +83,12 @@
           /></a>
         </li>
         <li class="redes-sociales">
-          <a
-            href="https://www.instagram.com/whoismonkyf/"
-            target="_blank"
+          <a href="https://www.instagram.com/whoismonkyf/" target="_blank"
             ><img src="../assets/instagram.png" alt="Logo Instagram"
           /></a>
         </li>
         <li class="redes-sociales">
-          <a
-            href="https://x.com/Xiocxis06"
-            target="_blank"
+          <a href="https://x.com/Xiocxis06" target="_blank"
             ><img src="../assets/x.png" alt="Logo Twitter"
           /></a>
         </li>

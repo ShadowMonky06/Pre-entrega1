@@ -1,11 +1,101 @@
+/* Reset y base */
 * {
   font-family: "Roboto", sans-serif;
   font-style: normal;
   font-weight: 400;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: linear-gradient(to bottom, #33ccff 0%, #ff99cc 100%);
+  background: linear-gradient(to bottom right, #33ccff 30%, #ff99cc 70%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem 0.7rem;
+}
+
+/* Tipografía global */
+h1 {
+  font-style: oblique;
+  font-size: 2.5rem;
+  font-weight: 700;
+  padding: 1rem;
+  text-decoration: underline;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+p {
+  text-align: justify;
+}
+
+figcaption {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Header y navegación */
+header {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.logo-svg {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+nav ul {
+  display: flex;
+  flex: 1;
+  justify-content: space-around;
+}
+
+.item-menu {
+  list-style: none;
+}
+
+.item-menu a {
+  text-decoration: none;
+}
+
+/* Contenido principal y tarjetas */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 30rem;
+  border: 1px solid black;
+  border-radius: 1rem;
+  padding: 1rem;
 }
 
 figure img {
@@ -17,22 +107,28 @@ figure img {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
-h1 {
-  font-style: oblique;
-  font-size: 2.5rem;
-  font-weight: 700;
+.article-card {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
 }
 
-h2 {
-  font-size: 1.8rem;
-  font-weight: 500;
+.article-card h3 {
+  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: underline;
+  margin-bottom: 0.5rem;
+  color: rgb(235, 122, 122);
+}
+
+/* Footer */
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 1rem 0;
 }
 
 .redes-sociales {
   list-style-type: none;
-}
-
-footer ul {
-  display: flex;
-  gap: 3rem;
 }
