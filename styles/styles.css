@@ -168,6 +168,30 @@ figure img.foto-index {
   color: #b8324f;
 }
 
+/* Proyectos */
+.grid-proyectos {
+  max-width: 62rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "proyecto1"
+    "proyecto2"
+    "proyecto3";
+  justify-items: center;
+}
+
+.proyecto1 {
+  grid-area: proyecto1;
+}
+
+.proyecto2 {
+  grid-area: proyecto2;
+}
+
+.proyecto3 {
+  grid-area: proyecto3;
+}
+
 /* FAQ */
 .faq-lista {
   width: 100%;
@@ -205,7 +229,7 @@ footer p {
   list-style-type: none;
 }
 
-a img {
+.redes-sociales img {
   width: 1.5rem;
   height: 1.5rem;
 }
@@ -227,6 +251,13 @@ a img {
     flex: 1;
     justify-content: space-around;
   }
+
+  .grid-proyectos {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "proyecto1 proyecto2"
+      "proyecto3 proyecto3";
+  }
 }
 
 /* Escritorio */
@@ -247,5 +278,12 @@ a img {
   footer ul {
     gap: 3rem;
     margin: 1rem 0;
+  }
+
+  /* Proyectos */
+  .grid-proyectos {
+    max-width: 78rem;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "proyecto1 proyecto2 proyecto3";
   }
 }
